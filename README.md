@@ -52,9 +52,9 @@ I'm a Computer Science Engineering student passionate about building web applica
 
 ### 🔗 Connect With Me
 
-- GitHub: [SheetalDandge](https://github.com/SheetalDandge)
-- LinkedIn: [Sheetal Dandge](https://www.linkedin.com/in/sheetal-dandge/)
+- 📧 **Email:** [sheetaldandge226@gmail.com](mailto:sheetaldandge226@gmail.com)
+- 💼 **LinkedIn:** [Sheetal Dandge](https://www.linkedin.com/in/sheetal-dandge-b4a90a321/)
+- 💻 **GitHub:** [SheetalDandge](https://github.com/SheetalDandge)
 
----
 
 ⭐ *Always learning, building, and growing as a developer.*
